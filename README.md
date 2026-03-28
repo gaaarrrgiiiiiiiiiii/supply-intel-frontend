@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌌 SupplyIntel — Futuristic Autonomous Supply Chain Dashboard
 
-## Getting Started
+Welcome to **SupplyIntel**, a premium, high-fidelity autonomous intelligence and procurement dashboard. This frontend is engineered for the future of supply chain visibility, combining high-end fintech aesthetics with powerful automation.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- **🚀 Autonomous Intelligence Engine**: Real-time supplier telemetry and anomaly detection.
+- **🎨 Premium Futuristic UI**: Deep indigo mesh backgrounds, glassmorphism cards, and realistic edge-lighting.
+- **📈 Advanced Data Viz**: Glowing, high-depth charts using Recharts with custom SVG filters.
+- **🔒 Secure Execution Workflow**: Controlled semi-autonomous RFQ and PO management.
+- **⚡ Built for Performance**: Leveraging Next.js 14, Tailwind CSS v4, and TanStack React Query.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **Data Fetching**: [TanStack React Query v5](https://tanstack.com/query)
+- **State Management**: [Zustand](https://github.com/pmndrs/zustand)
+- **Icons**: [Lucide React](https://lucide.dev/)
+- **Charts**: [Recharts](https://recharts.org/)
+- **Simulation**: Custom Axios-Mock-Adapter for decoupled development.
+
+---
+
+## 🚀 Getting Started
+
+### 1. Installation
+
+Clone the repository and install dependencies:
+
+```bash
+cd frontend
+npm install
+```
+
+### 2. Environment Setup
+
+Create a `.env.local` file in the root:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:8000
+NEXT_PUBLIC_USE_MOCKS=true # Set to false to connect to the live FastAPI backend
+```
+
+### 3. Run Locally
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application will be available at `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔭 Architecture
 
-## Learn More
+The project follows a modular, feature-based architecture:
 
-To learn more about Next.js, take a look at the following resources:
+- `app/`: Next.js App Router pages and layouts.
+- `components/ui/`: Reusable, atomic design system components (Glass Cards, Glow Buttons).
+- `components/domain/`: Feature-specific business components (AlertCards, ExecutionRows).
+- `lib/api/`: Service layer and Mock interceptors.
+- `types/`: Unified TypeScript contracts mapping to the backend.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🛡️ License
 
-## Deploy on Vercel
+Private / Internal Project for **SupplyIntel**.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*“Engineering the resilient supply chains of tomorrow, today.”*
